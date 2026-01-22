@@ -1,0 +1,6 @@
+
+{
+  "name": "PovertyShield AI",
+  "description": "An intelligent, ethical, and inclusive assistant supporting SDG 1: No Poverty. Helping vulnerable individuals access welfare, livelihood opportunities, and essential services with dignity.",
+  "requestFramePermissions": ["microphone"]
+}
